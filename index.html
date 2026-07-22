@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Rivers | Senior Full-Stack Developer & UI/UX Designer</title>
+    <meta name="description" content="Portfolio of Alex Rivers - Senior Full-Stack Developer & UI/UX Specialist crafting high-performance web apps, mobile solutions, and modern digital experiences.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas Glow Effects -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#hero" class="logo">
+                <span class="logo-icon"><i class="fa-solid => fa-code"></i></span>
+                <span class="logo-text">Alex<span class="highlight">.dev</span></span>
+            </a>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#hero" class="nav-link active"><i class="fa-solid fa-house"></i> Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> About</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link"><i class="fa-solid fa-layer-group"></i> Skills</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link"><i class="fa-solid fa-briefcase"></i> Projects</a></li>
+                    <li class="nav-item"><a href="#experience" class="nav-link"><i class="fa-solid fa-graduation-cap"></i> Timeline</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link"><i class="fa-solid fa-paper-plane"></i> Contact</a></li>
+                </ul>
+                
+                <div class="nav-close" id="nav-close">
+                    <i class="fa-solid fa-xmark"></i>
+                </div>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon theme-icon-dark"></i>
+                    <i class="fa-solid fa-sun theme-icon-light"></i>
+                </button>
+                
+                <a href="#contact" class="btn btn-primary btn-sm btn-nav-cta">
+                    <span>Hire Me</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <div class="nav-toggle" id="nav-toggle">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="hero">
+            <div class="hero-container container grid">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="pulse-dot"></span>
+                        <span>Available for Freelance & Remote Work</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Building Digital <br>
+                        <span class="gradient-text">Experiences</span> That Matter.
+                    </h1>
+
+                    <div class="typing-container">
+                        <span class="typing-static">I am a </span>
+                        <span class="typing-text" id="typing-text"></span>
+                        <span class="typing-cursor">|</span>
+                    </div>
+
+                    <p class="hero-description">
+                        Passionate Full-Stack Engineer and UI/UX Designer creating high-performance web applications, elegant intuitive interfaces, and scalable cloud solutions.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Projects</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>Get In Touch</span>
+                        </a>
+                    </div>
+
+                    <div class="social-links">
+                        <span class="social-label">Connect:</span>
+                        <a href="https://github.com" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener" class="social-icon" aria-label="Twitter">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a href="https://dribbble.com" target="_blank" rel="noopener" class="social-icon" aria-label="Dribbble">
+                            <i class="fa-brands fa-dribbble"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-img-wrapper">
+                    <div class="avatar-card glass-card">
+                        <div class="avatar-glow"></div>
+                        <img src="assets/images/avatar.png" alt="Alex Rivers Avatar" class="avatar-img">
+                        
+                        <!-- Floating Badges -->
+                        <div class="floating-badge badge-1 glass-card">
+                            <div class="badge-icon icon-cyan"><i class="fa-solid fa-code-commit"></i></div>
+                            <div class="badge-text">
+                                <strong>500+</strong>
+                                <span>Git Commits</span>
+                            </div>
+                        </div>
+
+                        <div class="floating-badge badge-2 glass-card">
+                            <div class="badge-icon icon-purple"><i class="fa-solid fa-star"></i></div>
+                            <div class="badge-text">
+                                <strong>5.0 ★★★★★</strong>
+                                <span>Client Rating</span>
+                            </div>
+                        </div>
+                        
+                        <div class="floating-badge badge-3 glass-card">
+                            <div class="badge-icon icon-emerald"><i class="fa-solid fa-bolt"></i></div>
+                            <div class="badge-text">
+                                <strong>99.9%</strong>
+                                <span>Uptime & Speed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Stats Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">WHO I AM</span>
+                    <h2 class="section-title">Crafting code with <span class="gradient-text">precision & passion</span></h2>
+                </div>
+
+                <div class="about-grid grid">
+                    <div class="about-card glass-card">
+                        <h3 class="about-card-title"><i class="fa-solid fa-rocket"></i> My Mission</h3>
+                        <p class="about-card-text">
+                            With over 6 years of professional development experience, I bridge the gap between creative visual design and robust backend engineering. I focus on clean code, seamless user interactions, and performance optimization.
+                        </p>
+                        <ul class="about-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Responsive & Mobile-First Web Architecture</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Modern Single-Page Applications (SPA)</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Restful APIs & Microservices Integration</li>
+                        </ul>
+                    </div>
+
+                    <div class="stats-grid grid">
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon"><i class="fa-solid fa-briefcase"></i></div>
+                            <div class="stat-number" data-target="6">0</div>
+                            <span class="stat-title">+ Years Experience</span>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                            <div class="stat-number" data-target="48">0</div>
+                            <span class="stat-title">+ Projects Completed</span>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+                            <div class="stat-number" data-target="35">0</div>
+                            <span class="stat-title">+ Happy Clients</span>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon"><i class="fa-solid fa-award"></i></div>
+                            <div class="stat-number" data-target="12">0</div>
+                            <span class="stat-title">+ Tech Awards</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">MY TOOLKIT</span>
+                    <h2 class="section-title">Skills & <span class="gradient-text">Technologies</span></h2>
+                </div>
+
+                <div class="skills-categories grid">
+                    <!-- Frontend Card -->
+                    <div class="skills-card glass-card">
+                        <div class="skills-header">
+                            <i class="fa-solid fa-desktop skills-category-icon"></i>
+                            <h3>Frontend Engineering</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-html5"></i> HTML5 / CSS3 / SASS</span>
+                                    <span class="skill-percentage">95%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 95%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-js"></i> JavaScript (ES6+) & TypeScript</span>
+                                    <span class="skill-percentage">92%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 92%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-react"></i> React.js / Next.js / Vue.js</span>
+                                    <span class="skill-percentage">88%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 88%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-wind"></i> TailwindCSS & Bootstrap</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend Card -->
+                    <div class="skills-card glass-card">
+                        <div class="skills-header">
+                            <i class="fa-solid fa-server skills-category-icon"></i>
+                            <h3>Backend & Databases</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-node-js"></i> Node.js & Express</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-python"></i> Python & FastAPI / Django</span>
+                                    <span class="skill-percentage">82%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 82%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-database"></i> PostgreSQL / MongoDB / Redis</span>
+                                    <span class="skill-percentage">86%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 86%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-aws"></i> AWS Cloud & Docker</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 80%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- UI/UX & Tools Card -->
+                    <div class="skills-card glass-card">
+                        <div class="skills-header">
+                            <i class="fa-solid fa-pen-ruler skills-category-icon"></i>
+                            <h3>Design & DevOps</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-figma"></i> Figma / UI Design & Prototyping</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-git-alt"></i> Git, GitHub & CI/CD Pipelines</span>
+                                    <span class="skill-percentage">94%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 94%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-gauge-high"></i> Web Performance & SEO</span>
+                                    <span class="skill-percentage">92%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 92%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-vial-circle-check"></i> Jest & End-to-End Testing</span>
+                                    <span class="skill-percentage">84%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 84%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">PORTFOLIO</span>
+                    <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                </div>
+
+                <!-- Filter Controls -->
+                <div class="filter-controls">
+                    <button class="filter-btn active" data-filter="all">All Works</button>
+                    <button class="filter-btn" data-filter="web">Web Apps</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                    <button class="filter-btn" data-filter="design">UI/UX Design</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid grid">
+                    <!-- Project Item 1 -->
+                    <div class="project-card glass-card" data-category="web" data-project-id="1">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/project1.png" alt="Nexus AI Analytics Dashboard" class="project-img">
+                            <div class="project-overlay">
+                                <button class="btn-icon open-modal-btn" aria-label="View Project Details">
+                                    <i class="fa-solid fa-expand"></i>
+                                </button>
+                                <a href="https://example.com" target="_blank" rel="noopener" class="btn-icon" aria-label="Live Preview">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-tag">Web App</span>
+                            <h3 class="project-title">Nexus AI Analytics Dashboard</h3>
+                            <p class="project-desc">A real-time data analytics suite powered by machine learning insights and customizable widgets.</p>
+                            <div class="project-tech">
+                                <span>React</span>
+                                <span>TypeScript</span>
+                                <span>Chart.js</span>
+                                <span>Node.js</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Item 2 -->
+                    <div class="project-card glass-card" data-category="mobile" data-project-id="2">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/project2.png" alt="PulseFit Health Tracker" class="project-img">
+                            <div class="project-overlay">
+                                <button class="btn-icon open-modal-btn" aria-label="View Project Details">
+                                    <i class="fa-solid fa-expand"></i>
+                                </button>
+                                <a href="https://example.com" target="_blank" rel="noopener" class="btn-icon" aria-label="Live Preview">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-tag">Mobile App</span>
+                            <h3 class="project-title">PulseFit Health Tracker</h3>
+                            <p class="project-desc">Cross-platform mobile application for monitoring daily fitness goals, nutrition, and workout stats.</p>
+                            <div class="project-tech">
+                                <span>React Native</span>
+                                <span>Redux Toolkit</span>
+                                <span>Firebase</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Item 3 -->
+                    <div class="project-card glass-card" data-category="design" data-project-id="3">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/project3.png" alt="Aura Creative Agency UI/UX" class="project-img">
+                            <div class="project-overlay">
+                                <button class="btn-icon open-modal-btn" aria-label="View Project Details">
+                                    <i class="fa-solid fa-expand"></i>
+                                </button>
+                                <a href="https://example.com" target="_blank" rel="noopener" class="btn-icon" aria-label="Live Preview">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-tag">UI/UX Design</span>
+                            <h3 class="project-title">Aura Design Studio Experience</h3>
+                            <p class="project-desc">High-concept design system and interactive landing page experience for a luxury digital agency.</p>
+                            <div class="project-tech">
+                                <span>Figma</span>
+                                <span>Design System</span>
+                                <span>GSAP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Modal Container -->
+        <div class="modal" id="project-modal">
+            <div class="modal-overlay" id="modal-overlay"></div>
+            <div class="modal-container glass-card">
+                <button class="modal-close" id="modal-close"><i class="fa-solid fa-xmark"></i></button>
+                <div class="modal-body" id="modal-body">
+                    <!-- Dynamic modal content loaded via JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Experience & Education Section -->
+        <section class="experience section" id="experience">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">MY JOURNEY</span>
+                    <h2 class="section-title">Career & <span class="gradient-text">Education</span></h2>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline">
+                        <!-- Item 1 -->
+                        <div class="timeline-item left">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card">
+                                <span class="timeline-date"><i class="fa-solid fa-calendar"></i> 2022 - Present</span>
+                                <h3 class="timeline-role">Lead Full-Stack Developer</h3>
+                                <h4 class="timeline-company">Vanguard Tech Innovations</h4>
+                                <p>Spearheaded front-end architecture modernization, reduced load times by 45%, and led a team of 6 engineers across complex SaaS product iterations.</p>
+                            </div>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="timeline-item right">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card">
+                                <span class="timeline-date"><i class="fa-solid fa-calendar"></i> 2020 - 2022</span>
+                                <h3 class="timeline-role">Senior Frontend Engineer</h3>
+                                <h4 class="timeline-company">PixelCraft Digital Agency</h4>
+                                <p>Developed over 20+ responsive web applications for enterprise clients using React, TypeScript, and micro-animations.</p>
+                            </div>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div class="timeline-item left">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card">
+                                <span class="timeline-date"><i class="fa-solid fa-calendar"></i> 2018 - 2020</span>
+                                <h3 class="timeline-role">UI/UX Web Developer</h3>
+                                <h4 class="timeline-company">Nexus Software Solutions</h4>
+                                <p>Designed and built user interfaces, established design systems, and collaborated closely with product owners.</p>
+                            </div>
+                        </div>
+
+                        <!-- Item 4 -->
+                        <div class="timeline-item right">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card">
+                                <span class="timeline-date"><i class="fa-solid fa-calendar"></i> 2014 - 2018</span>
+                                <h3 class="timeline-role">B.Sc. in Computer Science</h3>
+                                <h4 class="timeline-company">University of Technology</h4>
+                                <p>Graduated with Honors. Specialized in Software Engineering, Data Structures, and Human-Computer Interaction.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Offered Section -->
+        <section class="services section" id="services">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">WHAT I DO</span>
+                    <h2 class="section-title">Specialized <span class="gradient-text">Services</span></h2>
+                </div>
+
+                <div class="services-grid grid">
+                    <div class="service-card glass-card">
+                        <div class="service-icon icon-cyan"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3 class="service-title">Web Application Development</h3>
+                        <p class="service-desc">Custom, scalable web apps built with modern frameworks, high performance standards, and secure API integrations.</p>
+                    </div>
+
+                    <div class="service-card glass-card">
+                        <div class="service-icon icon-purple"><i class="fa-solid fa-object-group"></i></div>
+                        <h3 class="service-title">UI/UX & Design Systems</h3>
+                        <p class="service-desc">Crafting visually stunning user interfaces, interactive wireframes, prototypes, and reusable UI components.</p>
+                    </div>
+
+                    <div class="service-card glass-card">
+                        <div class="service-icon icon-emerald"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <h3 class="service-title">Cross-Platform Mobile Apps</h3>
+                        <p class="service-desc">Building sleek iOS and Android applications with React Native for fast and seamless native performance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">GET IN TOUCH</span>
+                    <h2 class="section-title">Let's Work <span class="gradient-text">Together</span></h2>
+                </div>
+
+                <div class="contact-wrapper grid">
+                    <div class="contact-info glass-card">
+                        <h3>Contact Information</h3>
+                        <p>Have a project in mind, a question, or want to say hello? Send me a message and I'll get back to you within 24 hours.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-detail-item">
+                                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <span class="contact-label">Email Me</span>
+                                    <a href="mailto:alex.rivers.dev@example.com" class="contact-value">alex.rivers.dev@example.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <span class="contact-label">Location</span>
+                                    <span class="contact-value">San Francisco, CA (Remote Worldwide)</span>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="contact-icon"><i class="fa-solid fa-clock"></i></div>
+                                <div>
+                                    <span class="contact-label">Working Hours</span>
+                                    <span class="contact-value">Mon - Fri: 09:00 AM - 06:00 PM EST</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <form class="contact-form glass-card" id="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="name" class="form-label">Your Name</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-user input-icon"></i>
+                                <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Sarah Connor" required>
+                            </div>
+                            <span class="form-error" id="name-error">Please enter your name</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Your Email Address</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-envelope input-icon"></i>
+                                <input type="email" id="email" name="email" class="form-input" placeholder="e.g. sarah@example.com" required>
+                            </div>
+                            <span class="form-error" id="email-error">Please enter a valid email address</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Subject</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-tag input-icon"></i>
+                                <input type="text" id="subject" name="subject" class="form-input" placeholder="Project Inquiry / Hiring" required>
+                            </div>
+                            <span class="form-error" id="subject-error">Please enter a subject</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Your Message</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-comment-dots input-icon textarea-icon"></i>
+                                <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell me about your project or idea..." rows="5" required></textarea>
+                            </div>
+                            <span class="form-error" id="message-error">Message must be at least 10 characters</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+                            <span>Send Message</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fa-solid fa-circle-check toast-icon"></i>
+        <div class="toast-message" id="toast-message">Your message has been sent successfully!</div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <a href="#hero" class="logo">
+                    <span class="logo-icon"><i class="fa-solid fa-code"></i></span>
+                    <span class="logo-text">Alex<span class="highlight">.dev</span></span>
+                </a>
+                <p class="footer-copy">&copy; 2026 Alex Rivers. All rights reserved. Crafted with passion & code.</p>
+            </div>
+
+            <a href="#hero" class="scroll-top-btn" id="scroll-top" aria-label="Scroll to top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
